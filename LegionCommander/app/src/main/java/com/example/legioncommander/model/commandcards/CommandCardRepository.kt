@@ -1089,7 +1089,6 @@ object CommandCardRepository {
             R.drawable.i_dont_believe_in_chance,
             2,
             factions = listOf(Faction.REPUBLIC),
-            cardStatus = CardStatus.UNRELEASED
         ),
         //Shaak Ti
         CommandCard(
@@ -1098,25 +1097,44 @@ object CommandCardRepository {
             R.drawable.unity_wins_wars,
             3,
             factions = listOf(Faction.REPUBLIC),
-            cardStatus = CardStatus.UNRELEASED
         ),
+        //Ki-Ad-Mundi
         CommandCard(
             "rep40",
+            "Force Of Will",
+            R.drawable.force_of_will,
+            3,
+            factions = listOf(Faction.REPUBLIC),
+        ),
+        //Mace Windu
+        CommandCard(
+            "rep41",
+            "This Party's Over",
+            R.drawable.this_partys_over,
+            1,
+            factions = listOf(Faction.REPUBLIC),
+        ),
+        CommandCard(
+            "rep42",
+            "Wisdom Of The Council",
+            R.drawable.wisdom_of_the_council,
+            1,
+            factions = listOf(Faction.REPUBLIC),
+        ),
+        CommandCard(
+            "rep43",
             "A Disturbance in the Force",
             R.drawable.a_disturbance_in_the_force,
             2,
             factions = listOf(Faction.REPUBLIC),
-            cardStatus = CardStatus.UNRELEASED
         ),
         CommandCard(
-            "rep41",
+            "rep44",
             "Evasive Action",
             R.drawable.evasive_action,
             2,
             factions = listOf(Faction.REPUBLIC),
-            cardStatus = CardStatus.UNRELEASED
         ),
-
 
         // --- CIS Cards ---
         //Generic
